@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on005363-blue)](https://doi.org/10.82901/nemar.on005363)
+
 This dataset contains the raw EEG data accompanying the paper "Healthy aging delays and dedifferentiates high-level visual representations". Please cite the above paper if you use this data.
 
 The dataset includes:
