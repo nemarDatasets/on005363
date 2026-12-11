@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Object recognition in healthy aging (ORHA) - EEG",
+  "description": "Raw EEG recordings from a study of object recognition in healthy aging, accompanying a paper on how aging delays and dedifferentiates high-level visual representations. Participants viewed images of faces, animals, places and objects on a grey background with a central fixation, with occasional catch trials, across 8 runs. The data are in BIDS format with BrainVision files and event files giving trial onsets, durations and types.",
+  "methods_description": "EEG was recorded with BrainVision hardware while participants viewed images from four categories (faces, animals, places, objects) plus catch trials across 8 runs. Event triggers mark stimulus categories, button presses, and run onset and end. The data were converted to BIDS with MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,6 +11,25 @@
     "Douglas D. Garrett": {},
     "Radoslaw M. Cichy": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "visual representations"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005363.v1.0.0",
@@ -38,6 +59,10 @@
   ],
   "funding_references": [
     {
+      "funder_name": "ERC",
+      "award_number": "ERC-StG-2018-803370"
+    },
+    {
       "funder_name": "DFG",
       "award_number": "CI241/1-1"
     },
@@ -50,21 +75,17 @@
       "award_number": "CI241/7-1"
     },
     {
-      "funder_name": "ERC",
-      "award_number": "ERC-StG-2018-803370"
-    },
-    {
       "funder_name": "DFG",
       "award_number": "INST 272/297-1"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "17.70 GB (130 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,27 +95,6 @@
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "Raw EEG recordings from a study of object recognition in healthy aging, accompanying a paper on how aging delays and dedifferentiates high-level visual representations. Participants viewed images of faces, animals, places and objects on a grey background with central fixation, with occasional catch trials, across 8 runs. The data are in BIDS format as BrainVision files with event files for stimulus onsets, trial types and button presses.",
-  "methods_description": "EEG was recorded with BrainVision equipment while participants viewed images from four categories (faces, animals, places, objects) plus catch trials during 8 runs. Event triggers mark stimulus categories, button presses, and run onset and end.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "object recognition"
-    },
-    {
-      "term": "Healthy Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000073656"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "visual representations"
-    }
   ],
   "source_hash": "118ed9b42f9fed3d56bbfdd5db333493e54c5cd43f5db822f1a44dfe9e2ed62a"
 }
